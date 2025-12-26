@@ -1,0 +1,5 @@
+{
+  "name": "BiliTV Lite",
+  "description": "A minimalist, TV-optimized Bilibili client interface featuring immersive playback, focus-based navigation, and AI-powered content discovery.",
+  "requestFramePermissions": []
+}
